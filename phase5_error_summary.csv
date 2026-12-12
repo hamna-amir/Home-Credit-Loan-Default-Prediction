@@ -1,0 +1,6 @@
+model,threshold,false_negatives,false_positives
+Decision Tree,0.6610466854033842,2119,6103
+Random Forest,0.5663909146236368,2135,5550
+Logistic Regression - no regularization,0.1602057744383986,2309,4457
+Logistic Regression - L2,0.6861043195873762,2312,4407
+Logistic Regression - L1,0.6859717239565831,2360,4296

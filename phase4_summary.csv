@@ -1,0 +1,10 @@
+,value
+train_rows,215257
+validation_rows,46127
+test_rows,46127
+feature_count_before_encoding,158
+winning_model_by_validation_auc,Logistic Regression - L2
+winning_model_validation_auc,0.750502157030263
+winning_logistic_by_validation_auc,Logistic Regression - L2
+winning_logistic_validation_auc,0.750502157030263
+held_out_test_roc_auc_for_validation_selected_model,0.7519931508301515
