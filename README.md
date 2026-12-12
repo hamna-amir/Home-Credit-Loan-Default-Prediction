@@ -57,47 +57,7 @@ F1-score: Harmonic mean of precision and recall.
 Log-Loss: Evaluates the quality of predicted probabilities.
 Brier Score: Measures the mean squared difference between predicted probabilities and actual binary outcomes.
 ROC curves and Precision-Recall curves are also used for model comparison.
-7. Final Model Leaderboard
-The following table summarizes the final model performance.
 
-Model
-CV ROC-AUC
-Test ROC-AUC
-Precision
-Recall
-F1-score
-Logistic Regression - No Regularization
-—
-—
-—
-—
-—
-Logistic Regression - L1
-—
-—
-—
-—
-—
-Logistic Regression - L2
-—
-—
-—
-—
-—
-Decision Tree
-—
-—
-—
-—
-—
-Random Forest
-—
-—
-—
-—
-—
-
-The final model is selected using validation performance. The test dataset is reserved for final evaluation.
 8. Technologies and Libraries
 The project uses Python and the following libraries:
 Python
