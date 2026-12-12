@@ -1,0 +1,71 @@
+column,dtype,missing_count,missing_pct,taxonomy,chi2_p_vs_target,rationale
+COMMONAREA_MODE,float64,214865,69.8723,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+COMMONAREA_AVG,float64,214865,69.8723,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+COMMONAREA_MEDI,float64,214865,69.8723,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+NONLIVINGAPARTMENTS_AVG,float64,213514,69.433,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+NONLIVINGAPARTMENTS_MODE,float64,213514,69.433,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+NONLIVINGAPARTMENTS_MEDI,float64,213514,69.433,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+FONDKAPREMONT_MODE,str,210295,68.3862,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+LIVINGAPARTMENTS_AVG,float64,210199,68.355,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+LIVINGAPARTMENTS_MEDI,float64,210199,68.355,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+LIVINGAPARTMENTS_MODE,float64,210199,68.355,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+FLOORSMIN_MODE,float64,208642,67.8486,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+FLOORSMIN_MEDI,float64,208642,67.8486,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+FLOORSMIN_AVG,float64,208642,67.8486,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+YEARS_BUILD_MODE,float64,204488,66.4978,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+YEARS_BUILD_MEDI,float64,204488,66.4978,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+YEARS_BUILD_AVG,float64,204488,66.4978,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+OWN_CAR_AGE,float64,202929,65.9908,Structural Null,0.0,Undefined when FLAG_OWN_CAR == N
+LANDAREA_AVG,float64,182590,59.3767,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+LANDAREA_MODE,float64,182590,59.3767,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+LANDAREA_MEDI,float64,182590,59.3767,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+BASEMENTAREA_MODE,float64,179943,58.516,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+BASEMENTAREA_MEDI,float64,179943,58.516,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+BASEMENTAREA_AVG,float64,179943,58.516,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+EXT_SOURCE_1,float64,173378,56.3811,MAR,0.0,Missingness rate varies significantly with default outcome
+NONLIVINGAREA_MEDI,float64,169682,55.1792,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+NONLIVINGAREA_MODE,float64,169682,55.1792,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+NONLIVINGAREA_AVG,float64,169682,55.1792,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+ELEVATORS_MEDI,float64,163891,53.296,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+ELEVATORS_AVG,float64,163891,53.296,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+ELEVATORS_MODE,float64,163891,53.296,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+WALLSMATERIAL_MODE,str,156341,50.8408,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+APARTMENTS_MEDI,float64,156061,50.7497,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+APARTMENTS_MODE,float64,156061,50.7497,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+APARTMENTS_AVG,float64,156061,50.7497,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+ENTRANCES_MODE,float64,154828,50.3488,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+ENTRANCES_MEDI,float64,154828,50.3488,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+ENTRANCES_AVG,float64,154828,50.3488,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+LIVINGAREA_AVG,float64,154350,50.1933,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+LIVINGAREA_MEDI,float64,154350,50.1933,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+LIVINGAREA_MODE,float64,154350,50.1933,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+HOUSETYPE_MODE,str,154297,50.1761,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+FLOORSMAX_MEDI,float64,153020,49.7608,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+FLOORSMAX_AVG,float64,153020,49.7608,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+FLOORSMAX_MODE,float64,153020,49.7608,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+YEARS_BEGINEXPLUATATION_MODE,float64,150007,48.781,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+YEARS_BEGINEXPLUATATION_MEDI,float64,150007,48.781,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+YEARS_BEGINEXPLUATATION_AVG,float64,150007,48.781,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+TOTALAREA_MODE,float64,148431,48.2685,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+EMERGENCYSTATE_MODE,str,145755,47.3983,Structural Null,0.0,Apartment or building attributes missing for non-apartment residences
+OCCUPATION_TYPE,str,96391,31.3455,MAR,0.0,Missing predominantly for Pensioner and Unemployed income groups
+EXT_SOURCE_3,float64,60965,19.8253,MAR,0.0,Missingness rate varies significantly with default outcome
+YEARS_EMPLOYED,float64,55374,18.0072,Structural Null,0.0,Sentinel 365243 replaced for pensioners and unemployed
+AMT_REQ_CREDIT_BUREAU_MON,float64,41519,13.5016,Structural Null,0.0,Applicant has no recorded credit bureau enquiry block
+AMT_REQ_CREDIT_BUREAU_QRT,float64,41519,13.5016,Structural Null,0.0,Applicant has no recorded credit bureau enquiry block
+AMT_REQ_CREDIT_BUREAU_YEAR,float64,41519,13.5016,Structural Null,0.0,Applicant has no recorded credit bureau enquiry block
+AMT_REQ_CREDIT_BUREAU_DAY,float64,41519,13.5016,Structural Null,0.0,Applicant has no recorded credit bureau enquiry block
+AMT_REQ_CREDIT_BUREAU_HOUR,float64,41519,13.5016,Structural Null,0.0,Applicant has no recorded credit bureau enquiry block
+AMT_REQ_CREDIT_BUREAU_WEEK,float64,41519,13.5016,Structural Null,0.0,Applicant has no recorded credit bureau enquiry block
+NAME_TYPE_SUITE,str,1292,0.4201,MCAR,0.000542,Low-frequency random omission with no systematic mechanism
+OBS_60_CNT_SOCIAL_CIRCLE,float64,1021,0.332,MCAR,0.0,Low-frequency random omission with no systematic mechanism
+DEF_60_CNT_SOCIAL_CIRCLE,float64,1021,0.332,MCAR,0.0,Low-frequency random omission with no systematic mechanism
+OBS_30_CNT_SOCIAL_CIRCLE,float64,1021,0.332,MCAR,0.0,Low-frequency random omission with no systematic mechanism
+DEF_30_CNT_SOCIAL_CIRCLE,float64,1021,0.332,MCAR,0.0,Low-frequency random omission with no systematic mechanism
+EXT_SOURCE_2,float64,660,0.2146,MCAR,0.911047,Low-frequency random omission with no systematic mechanism
+AMT_GOODS_PRICE,float64,278,0.0904,MCAR,0.835525,Low-frequency random omission with no systematic mechanism
+AMT_ANNUITY,float64,12,0.0039,MCAR,0.61938,Low-frequency random omission with no systematic mechanism
+CODE_GENDER,str,4,0.0013,MCAR,1.0,Low-frequency random omission with no systematic mechanism
+NAME_FAMILY_STATUS,str,2,0.0007,MCAR,1.0,Low-frequency random omission with no systematic mechanism
+CNT_FAM_MEMBERS,float64,2,0.0007,MCAR,1.0,Low-frequency random omission with no systematic mechanism
+DAYS_LAST_PHONE_CHANGE_POS,float64,1,0.0003,MCAR,1.0,Low-frequency random omission with no systematic mechanism
